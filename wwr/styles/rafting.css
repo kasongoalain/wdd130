@@ -113,8 +113,12 @@ footer {
   justify-content: space-around;
   text-align: center;
   border: 2px solid navy;
-  font-style: italic;
-  font-size: 10px;
+
+  footer p {
+    align-self: center;
+    font-style: italic;
+    font-size: 14px;
+  }
 
 }
 
