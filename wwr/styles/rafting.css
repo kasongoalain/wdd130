@@ -269,6 +269,7 @@ button {
   color: black;
   text-align: left;
   align-self: center;
+  font-size: 12px;
 }
 
 .purpose-group {
@@ -286,6 +287,7 @@ button {
 
 .purpose-group input[type="radio"] {
   width: auto;
+  font-size: 12px;
 }
 
 label {
@@ -341,7 +343,7 @@ button {
 
 .contact-form label[for="message"] {
   color: black;
-  font: size 12px;
+  font-size: 12px;
 }
 
 button:hover,
