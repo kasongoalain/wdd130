@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Contact us for questions, support, or service requests. We are here to help with your inquiries and provide assistance.">
     <meta name="author" content="Djoko Alain Kasongo">
-    <link rel="stylesheet" href="styles/raftingcopy.css">
+    <link rel="stylesheet" href="styles/rafting.css">
     <title>Contact Us | White water Rafting Company</title>
 
 </head>
@@ -24,7 +24,7 @@
         </nav>
     </header>
     <main>
-        <div class="hero">
+        <div class="location">
             <h1>White Water Rafting Company </h1>
             <article>
                 <p>123 Main River Street</p>
@@ -33,30 +33,39 @@
                 <p>info@whitewater.com</p>
             </article>
         </div>
-        <section class="history">
+        <section class="company-info">
             <img src="images/map.jpg" alt="kolob map">
             <form class="contact-form">
                 <label for="name">Name</label>
                 <input type="text" id="name" name="name" placeholder="Enter your name" required>
-                <label for="emal">Email</label>
+                <label for="email">Email</label>
                 <input type="email" id="email" name="email" placeholder="Enter your email" required>
-                <fieldset>
-                    <legend class="purpose-group">Message Purpose</legend>
+                <label class="purpose-label">Message Purpose</label>
+                <div class="purpose-group">
                     <label>
-                        <input type="radio" name="purpose" value="general">General Enquiry
-                        <input type="radio" name="purpose" value="reservation">Reservation Question
-                        <input type="radio" name="purpose" value="suggestion">Website Suggestion
+                        <input type="radio" name="purpose" value="general" required>
+                        General Inquiry
                     </label>
-                </fieldset>
-                <label  for="message">Message</label>
-                <textarea id="message" name="message" placeholder="Type your message here" required ></textarea>
+
+                    <label>
+                        <input type="radio" name="purpose" value="reservation">
+                        Reservation Question
+                    </label>
+
+                    <label>
+                        <input type="radio" name="purpose" value="suggestion">
+                        Website Suggestion
+                    </label>
+                </div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" placeholder="Type your message here" required></textarea>
                 <label class="newsletter">
                     <input type="checkbox" name="newsletter">Please Subscribe me to the monthly newsletter
                 </label>
                 <button type="submit">Get in touch</button>
             </form>
         </section>
-        <section class="adventures">
+        <section class="employer">
             <h2>We Are Here to Serve You</h2>
             <figure>
                 <img src="images/alain.jpg" alt="whitewater employee 1">
@@ -70,7 +79,7 @@
                 <img src="images/vincent.jpg" alt="whitewater employee 3">
                 <figcaption>Vincent Mukalay</figcaption>
             </figure>
-            
+
         </section>
     </main>
     <footer>
