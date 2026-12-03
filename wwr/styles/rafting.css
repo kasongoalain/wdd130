@@ -113,13 +113,13 @@ footer {
   justify-content: space-around;
   text-align: center;
   border: 2px solid navy;
+}
 
-  footer p {
-    align-self: center;
-    font-style: italic;
-    font-size: 14px;
-  }
-
+footer p {
+  align-self: center;
+  font-style: italic;
+  font-size: 14px;
+  text-align: left;
 }
 
 .hero {
